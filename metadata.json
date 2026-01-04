@@ -1,0 +1,7 @@
+{
+  "name": "TIENLX",
+  "description": "Professional AI Text-to-Speech Studio with Gemini AI and Advanced Mastering.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
